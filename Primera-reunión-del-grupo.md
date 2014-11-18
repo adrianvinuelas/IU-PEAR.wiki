@@ -1,0 +1,1 @@
+Hoy nos hemos reunido los integrantes del grupo PEAR para hablar sobre como empezar el juego. Hemos decidido seguir unas pautas parecidas a lo que hemos practicado con allien invasion. Es decir, ir por prototipos y poco a poco. En esta reunión hemos pensado en hacer el canvas y cómo hacer las fichas.
