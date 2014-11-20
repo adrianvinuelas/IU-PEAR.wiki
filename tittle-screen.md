@@ -1,0 +1,1 @@
+Por último hoy, he implementado un pequeño tittle screen de prueba, que pide pulsar espacio para comenzar a jugar, y he estructurado un poco mejor el objeto Game para el futuro.
