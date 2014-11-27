@@ -1,0 +1,1 @@
+Nos hemos reunido toda la tarde. Los avances se han subido al github. Hemos intentado rotar la ficha pero no lo hemos conseguido. 
