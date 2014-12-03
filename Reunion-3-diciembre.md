@@ -1,0 +1,1 @@
+Nos hemos reunido el equipo despues de la clase. Hemos dejado finiquitado el aspecto visual de rotar y trasladar y hemos añadido un screen de ayuda para los usuarios que no sepan jugar (pulsando la tecla espacio). Tenemos pendiente controlar los turnos y hacer un constructor tablero(esto teniendo en cuenta la IA)
