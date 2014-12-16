@@ -1,0 +1,1 @@
+Hemos quedado hoy, 16 de Diciembre, para ir terminando la parte visual de la IU. Nos queda perfeccionar la parte de colocar seguidores, que se intentará esta tarde. Después de esto ya solo quedaría hablar todo con IA mediante los meteor.call y meteor.methods. Mañana tenemos una reunión con el profesor para tener mas claros los conceptos de Meteor y poder finalizar nuestra parte.+
