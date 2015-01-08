@@ -1,0 +1,2 @@
+Hoy volvemos a quedar todo el grupo para seguir con la práctica, ya que en navidades hemos  tenido que estar un poco parados por estar fuera y porque nos quedamos justo en un punto en el que estamos atascados y no sabemos muy bien como terminarlo.
+Intentaremos hoy entender lo que nos queda para sino mañana ir a una tutoría, y ponernos otra vez a trabajar a diario para terminar lo que nos queda.
