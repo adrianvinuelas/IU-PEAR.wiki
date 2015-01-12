@@ -1,0 +1,1 @@
+Hemos tenido una reunión de grupo con IA y PL para asentar bases de la integración. Hemos quedado el viernes para intentar integrar algo entre IA e IU. Esta tarde pondremos los Meteor.call que son necesarios para comunicarse con IA, además de definir los objetos y argumentos como hemos acordado esta mañana para que la integración sea posible y fácil.
