@@ -1,0 +1,1 @@
+Hoy nos hemos reunido con el Profesor para aclarar dudas que tenemos. Después de la reunión intentaremos terminar hoy la parte de hacer el turno... con distintos navegadores. Para ello utilizaremos colecciones y hacer metodos con tipo find e insert
