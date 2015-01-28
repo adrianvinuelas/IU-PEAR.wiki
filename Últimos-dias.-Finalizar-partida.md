@@ -1,0 +1,2 @@
+A falta de un dia para entregar la práctica final ya hemos acabado toda nuestra parte de IU y estamos finalizando detalles con los demas grupos. Hoy esperaremos terminar el "finalizar partida ", que lo que hace es que al finalizar una partida, te pinte un resumen de las puntuaciones y seguidamente al pulsar la tecla "F", vuelva a empezar la partida de nuevo, con el tablero vacio.
+Esta tarde por lo tanto, terminaremos con esto y veremos que no hay ningun error para la presentación final
